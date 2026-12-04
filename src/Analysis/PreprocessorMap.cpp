@@ -410,7 +410,7 @@ void Preprocessor::processFiles(const Options &opt) const {
       dipoleStrength =
           -convertEpicsDipole(getPv(detEvent, li20_lgps_3330_bact) * 1e9,
                               opt.deflectionAngle, opt.dipoleLength);
-      xCorrectorStrength = convertEpicsXCorrector(
+      xCorrectorStrength = -convertEpicsXCorrector(
           getPv(detEvent, li20_xcor_3276_bact), opt.xCorrectorLength);
       quadTripletFocusingEnergy = getPv(detEvent, quad_focusing_energy_key);
       quadTripletObjectZ = getPv(detEvent, quad_object_z_key);
